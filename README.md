@@ -72,9 +72,9 @@ developer = {
 
 | Proyecto | Descripción | Tecnologías | Demo |
 |----------|-------------|-------------|------|
-| [🛒 Sistema de Ventas Supermercado](https://github.com/Kadir011/Sistema-de-Ventas-Supermercado) | Plataforma de e-commerce y POS para supermercados con chatbot IA (Gemini), escáner de códigos de barras y generación de facturas PDF | Django, PostgreSQL, Tailwind CSS, Gemini AI | — |
+| [🛒 Sistema de Ventas Supermercado](https://github.com/Kadir011/Sistema-de-Ventas-Supermercado) | Plataforma de e-commerce y POS para supermercados con chatbot IA (Gemini), escáner de códigos de barras y generación de facturas PDF | Django, PostgreSQL, Tailwind CSS, Gemini AI | [🌐 Live](https://my-supermarket-6l71.onrender.com/) |
 | [🤖 Sistema de Encuestas para Chatbots Académicos](https://github.com/Kadir011/Sistema-de-Encuestas-para-Chatbots-Academicos) | Plataforma full-stack para recopilar y analizar datos sobre el uso de chatbots IA en educación. Desplegada en producción | React, Express.js, PostgreSQL, JWT, Chart.js | [🌐 Live](https://chatbot-surveys-frontend.vercel.app/) |
-| [🎬 YouTube Downloader Web](https://github.com/Kadir011/download_youtube_web) | Descargador de videos de YouTube con interfaz web | Python, Flask | — |
+| [🎬 YouTube Downloader Web](https://github.com/Kadir011/download_youtube_web) | Descargador de videos de YouTube con interfaz web | Python, Flask | [🌐 Live](https://download-youtube-web-ulks.onrender.com/) |
 | [🎭 Asistente Cultural](https://github.com/Kadir011/Asistente-Cultural) | Asistente web cultural desarrollado con Django | Django, Python, HTML, JS | — |
 
 ---
