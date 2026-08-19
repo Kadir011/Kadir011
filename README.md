@@ -40,6 +40,7 @@ class Developer:
             "data consistency under concurrency",
             "production-ready architecture",
         ]
+        self.workflow = "AI-assisted development (Copilot, Claude Code) with own review & validation"
 
     def currently(self) -> str:
         return "always learning, always shipping"
@@ -67,6 +68,15 @@ class Developer:
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+**Architecture & Security**
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Testing**
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
 **Data & Infra**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -89,7 +99,7 @@ class Developer:
 
 Web platform connecting Ecuadorian university students with qualified tutors, automatically generating AI-powered exam simulations from each session's material.
 
-**Highlights:** standalone FastAPI microservice for AI-generated simulations (DeepSeek, Grok) · automatic geographic access restriction by IP · tutor review flow before publishing AI-generated content
+**Highlights:** standalone FastAPI microservice acting as an orchestration layer for AI-generated simulations (DeepSeek, Grok), decoupling business logic from external model consumption · automatic geographic access restriction by IP · tutor review flow before publishing AI-generated content
 
 `Python` `Django` `FastAPI` `PostgreSQL` `Supabase` `Bootstrap 5`
 
@@ -104,9 +114,9 @@ Web platform connecting Ecuadorian university students with qualified tutors, au
 
 Full-stack POS + e-commerce platform running on the same database, with end-to-end idempotency, an expiring discount engine, and an inventory-aware AI chatbot.
 
-**Highlights:** idempotency via unique UUID + database-level constraint · Strategy, Singleton and Builder patterns · Gemini AI chatbot with role-based prompts
+**Highlights:** idempotency via unique UUID + database-level constraint · simulated checkout with card validation (Luhn algorithm) and masked card data · Strategy, Singleton and Builder patterns · Gemini AI chatbot with role-based prompts · automated test coverage (Pytest, Django TestCase)
 
-`Python` `Django` `PostgreSQL` `Supabase` `Tailwind CSS` `Docker`
+`Python` `Django` `PostgreSQL` `Supabase` `Tailwind CSS` `Docker` `Pytest`
 
 **[🌐 Live Demo](https://my-supermarket-6l71.onrender.com/)**
 
@@ -159,6 +169,8 @@ Django-based cultural assistant web app, currently under local development.
 - 🔨 Building full-stack web applications with **React + Django / Express**
 - 📡 Designing and consuming **REST APIs**
 - 🗄️ Working with **PostgreSQL** and **Supabase**
+- 🧪 Backing critical flows with **automated testing** (Pytest, Django TestCase)
+- 🤖 Using AI agents (Copilot, Claude Code) as part of my dev workflow — always under my own review and validation
 - 📚 Deepening knowledge in software architecture and production-grade design patterns
 
 <br>
