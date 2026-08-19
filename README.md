@@ -40,7 +40,7 @@ class Developer:
             "data consistency under concurrency",
             "production-ready architecture",
         ]
-        self.workflow = "AI-assisted development (Copilot, Claude Code) with own review & validation"
+        self.workflow = "AI-assisted development with own review & validation"
 
     def currently(self) -> str:
         return "always learning, always shipping"
